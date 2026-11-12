@@ -19,6 +19,7 @@ alias search='apt-cache search'
 alias reboot='sudo reboot'
 alias poweroff='sudo poweroff'
 alias sysinfo='inxi -Fxxxrza'
+alias btop='btop --utf-force'
 
 # Navigation & files
 alias ls='eza -l --color=auto --group-directories-first'
