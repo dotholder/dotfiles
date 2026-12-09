@@ -10,8 +10,8 @@ command -v fastfetch &>/dev/null && fastfetch
 # ============================
 
 # Package management
-alias update='sudo pacman -Syu --noconfirm && (pacman -Qdtq | xargs -r sudo pacman -Rns --noconfirm) && sudo pacman -Sc --noconfirm'
-alias installpkg='sudo pacman -S --noconfirm'
+alias update='sudo pacman -Syu --noconfirm && (pacman -Qdtq | xargs -r sudo pacman -Rns --noconfirm) && sudo paccache -rk2'
+alias installpkg='sudo pacman -S --needed --noconfirm'
 alias removepkg='sudo pacman -Rns --noconfirm'
 alias search='pacman -Ss'
 
