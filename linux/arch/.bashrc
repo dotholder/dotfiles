@@ -10,10 +10,10 @@ command -v fastfetch &>/dev/null && fastfetch
 # ============================
 
 # Package management
-alias update='sudo apt update && sudo apt full-upgrade -y && sudo apt autoremove --purge -y && sudo apt clean'
-alias installpkg='sudo apt install -y'
-alias removepkg='sudo apt purge -y'
-alias search='apt-cache search'
+alias update='sudo pacman -Syu --noconfirm && (pacman -Qdtq | xargs -r sudo pacman -Rns --noconfirm) && sudo pacman -Sc --noconfirm'
+alias installpkg='sudo pacman -S --noconfirm'
+alias removepkg='sudo pacman -Rns --noconfirm'
+alias search='pacman -Ss'
 
 # System commands
 alias reboot='sudo reboot'
